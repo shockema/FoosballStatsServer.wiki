@@ -5,7 +5,7 @@ Welcome to the FoosballStatsServer wiki!
 * Add "challenge" and "find game" (matchmaker) commands
 * Improve statistics display in Slack
 * Report stats on players' offensive and defensive effectiveness
-* Generalize from hardcode colors (red, black)
+* Generalize from hardcoded colors (red, black)
 * Generalize from Foosball to more games (e.g., Ping Pong).
 * Build out Web interface too (like [this one](https://github.com/djg07/BluedotFoosballTracker).
   - add ability to keep score during games (record when goals/points are scored in realtime)
