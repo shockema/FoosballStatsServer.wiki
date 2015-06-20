@@ -3,6 +3,7 @@ Welcome to the FoosballStatsServer wiki!
 
 # Roadmap
 * Add "challenge" and "find game" (matchmaker) commands
+* Delete game command
 * Improve statistics display in Slack
 * Report stats on players' offensive and defensive effectiveness
 * Generalize from hardcoded colors (red, black)
