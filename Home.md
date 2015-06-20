@@ -13,6 +13,6 @@ Welcome to the FoosballStatsServer wiki!
   - track person and position that scored (using a graphical "table map")
   - keep stats on how long each point took, player effectiveness with different positions, etc.
   - add "leaderboard" page
-* Mobile apps to allow for storing friend info, etc.
+* Mobile apps to allow for storing friend info, push notifications of games and game requests, etc.
 * Support for tournaments
 * More trash talking features!
